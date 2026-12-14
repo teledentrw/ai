@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assessments | TELEDENT DENTAL AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
+    <script src="js/assessments.js" defer></script>
+</head>
+<body class="app-page">
+<div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+        <a href="dashboard.html" class="brand sidebar-brand">
+            <span class="brand-icon">T</span>
+            <span class="brand-name">TELEDENT <small>DENTAL AI</small></span>
+        </a>
+        <p class="sidebar-label">WORKSPACE</p>
+        <nav class="sidebar-nav">
+            <a href="dashboard.html">▦ Dashboard</a>
+            <a href="patients.html">♙ Patients</a>
+            <a href="dental-analysis.html">✧ Dental Analysis</a>
+            <a href="xray-analysis.html">▧ X-ray Analysis</a>
+            <a href="assessments.html" class="active">▤ Assessments</a>
+            <a href="dentist-portal.html">⚕ Dentist Portal</a>
+            <a href="knowledge-base.html">▣ Knowledge Base</a>
+        </nav>
+    </aside>
+
+    <main class="app-main">
+        <header class="app-header">
+            <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+            <div>
+                <h2>AI Assessments</h2>
+                <p>Review available assessment records.</p>
+            </div>
+        </header>
+
+        <div class="page-content">
+
+            <section class="page-title-row">
+                <div>
+                    <span class="eyebrow">ASSESSMENT MANAGEMENT</span>
+                    <h1>Assessment Records</h1>
+                    <p>Monitor assessment status and dentist reviews.</p>
+                </div>
+            </section>
+
+            <section class="content-card">
+                <div class="search-toolbar">
+                    <input type="search" id="assessmentSearch"
+                        placeholder="Search assessment ID or patient ID">
+
+                    <select id="assessmentFilter">
+                        <option value="all">All assessments</option>
+                        <option value="pending">Pending review</option>
+                        <option value="reviewed">Reviewed</option>
+                        <option value="rejected">Rejected</option>
+                    </select>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Assessment ID</th>
+                                <th>Patient ID</th>
+                                <th>Assessment Type</th>
+                                <th>Review Status</th>
+                                <th>Date</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="assessmentTableBody">
+                            <tr>
+                                <td colspan="6">Assessment records will appear here.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </div>
+    </main>
+</div>
+
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/assessment.js"></script>
+</body>
+
+</html>

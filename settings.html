@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | TELEDENT DENTAL AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
+    <script src="js/settings.js" defer></script>
+</head>
+<body class="app-page">
+<div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+        <a href="dashboard.html" class="brand sidebar-brand">
+            <span class="brand-icon">T</span>
+            <span class="brand-name">TELEDENT <small>DENTAL AI</small></span>
+        </a>
+        <p class="sidebar-label">WORKSPACE</p>
+        <nav class="sidebar-nav">
+            <a href="dashboard.html">▦ Dashboard</a>
+            <a href="patients.html">♙ Patients</a>
+            <a href="dental-analysis.html">✧ Dental Analysis</a>
+            <a href="xray-analysis.html">▧ X-ray Analysis</a>
+            <a href="assessments.html">▤ Assessments</a>
+            <a href="dentist-portal.html">⚕ Dentist Portal</a>
+            <a href="knowledge-base.html">▣ Knowledge Base</a>
+        </nav>
+
+        <p class="sidebar-label">ACCOUNT</p>
+        <nav class="sidebar-nav">
+            <a href="settings.html" class="active">⚙ Settings</a>
+            <a href="login.html">↪ Sign out</a>
+        </nav>
+    </aside>
+
+    <main class="app-main">
+        <header class="app-header">
+            <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+            <div>
+                <h2>Platform Settings</h2>
+                <p>Manage your account preferences.</p>
+            </div>
+        </header>
+
+        <div class="page-content">
+
+            <section class="page-title-row">
+                <div>
+                    <span class="eyebrow">CONFIGURATION</span>
+                    <h1>Settings</h1>
+                    <p>Account and application preferences.</p>
+                </div>
+            </section>
+
+            <section class="content-card settings-section">
+                <h3>Profile Information</h3>
+
+                <form id="profileSettingsForm">
+                    <label for="settingsName">Full name</label>
+                    <input id="settingsName" name="full_name" type="text">
+
+                    <label for="settingsEmail">Email address</label>
+                    <input id="settingsEmail" name="email" type="email">
+
+                    <button type="submit" class="btn btn-primary">
+                        Save Profile
+                    </button>
+                </form>
+            </section>
+
+            <section class="content-card settings-section">
+                <h3>Security</h3>
+                <p>Account security and password management.</p>
+                <button type="button" id="changePasswordButton"
+                    class="btn btn-outline">
+                    Change Password
+                </button>
+            </section>
+
+            <section class="content-card settings-section">
+                <h3>Application Information</h3>
+                <p>TELEDENT DENTAL AI</p>
+                <p>Platform version: 1.0</p>
+            </section>
+
+        </div>
+    </main>
+</div>
+</body>
+</html>

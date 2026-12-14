@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102b46">
+    <title>Create Account | TELEDENT DENTAL AI</title>
+    <link rel="stylesheet" href="css/style.css">
+   <script type="module" src="js/auth.js"></script>
+</head>
+<body class="auth-page">
+
+<main class="auth-layout">
+
+    <section class="auth-brand-panel">
+        <a href="index.html" class="brand auth-brand">
+            <span class="brand-icon">T</span>
+            <span class="brand-name">TELEDENT <small>DENTAL AI</small></span>
+        </a>
+
+        <div class="auth-brand-content">
+            <span class="eyebrow">JOIN OUR PLATFORM</span>
+            <h1>Connect with intelligent dental technology.</h1>
+            <p>
+                Create your account to access the TELEDENT
+                DENTAL AI digital environment.
+            </p>
+        </div>
+
+        <p class="auth-panel-footer">TELEDENT DENTAL AI</p>
+    </section>
+
+    <section class="auth-form-panel">
+        <div class="auth-form-container">
+
+            <a href="index.html" class="back-link">← Back to home</a>
+
+            <span class="eyebrow">CREATE YOUR ACCOUNT</span>
+            <h2>Get started</h2>
+            <p class="form-description">
+                Enter your information to request an account.
+            </p>
+
+            <form id="registerForm">
+
+                <label for="fullName">Full name</label>
+                <input type="text" id="fullName" name="full_name"
+                    placeholder="Your full name" autocomplete="name" required>
+
+                <label for="registerEmail">Email address</label>
+                <input type="email" id="registerEmail" name="email"
+                    placeholder="Your email address" autocomplete="email" required>
+
+                <label for="role">Account type</label>
+                <select id="role" name="role" required>
+                    <option value="">Select account type</option>
+                    <option value="patient">Patient</option>
+                    <option value="dentist">Dentist</option>
+                </select>
+
+                <label for="registerPassword">Password</label>
+                <input type="password" id="registerPassword" name="password"
+                    placeholder="Create a password"
+                    autocomplete="new-password" required minlength="8">
+
+                <label for="confirmPassword">Confirm password</label>
+                <input type="password" id="confirmPassword"
+                    name="confirm_password"
+                    placeholder="Confirm your password"
+                    autocomplete="new-password" required minlength="8">
+
+                <label class="checkbox-label terms-label">
+                    <input type="checkbox" id="terms" required>
+                    I agree to the platform's terms and privacy policy.
+                </label>
+
+                <button type="submit" class="btn btn-primary btn-full">
+                    Create Account →
+                </button>
+
+                <p id="registerMessage" class="form-message" aria-live="polite"></p>
+
+            </form>
+
+            <p class="auth-switch">
+                Already registered?
+                <a href="login.html">Log in</a>
+            </p>
+
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>

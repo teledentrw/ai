@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102b46">
+    <title>Dashboard | TELEDENT DENTAL AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
+    <script type="module" src="js/dashboard.js"></script>
+</head>
+<body class="app-page">
+
+<div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+
+        <a href="dashboard.html" class="brand sidebar-brand">
+            <span class="brand-icon">T</span>
+            <span class="brand-name">TELEDENT <small>DENTAL AI</small></span>
+        </a>
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="active">▦ Dashboard</a>
+            <a href="patients.html">♙ Patients</a>
+            <a href="dental-analysis.html">✧ Dental Analysis</a>
+            <a href="xray-analysis.html">▧ X-ray Analysis</a>
+            <a href="assessments.html">▤ Assessments</a>
+            <a href="dentist-portal.html">⚕ Dentist Portal</a>
+            <a href="knowledge-base.html">▣ Knowledge Base</a>
+        </nav>
+
+        <p class="sidebar-label">ACCOUNT</p>
+
+        <nav class="sidebar-nav">
+            <a href="settings.html">⚙ Settings</a>
+            <a href="login.html" id="logoutLink">↪ Sign out</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <strong>TELEDENT AI</strong>
+            <small>Dental healthcare workspace</small>
+        </div>
+
+    </aside>
+
+    <main class="app-main">
+
+        <header class="app-header">
+            <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">☰</button>
+
+            <div>
+                <h2>Dashboard</h2>
+                <p>Welcome to your dental workspace.</p>
+            </div>
+
+            <div class="header-user">
+                <span class="user-avatar">U</span>
+                <span id="currentUserName">Account</span>
+            </div>
+        </header>
+
+        <div class="page-content">
+
+            <section class="welcome-banner">
+                <div>
+                    <span class="eyebrow">YOUR DENTAL WORKSPACE</span>
+                    <h1>Welcome to TELEDENT DENTAL AI</h1>
+                    <p>Manage your dental information and available platform tools.</p>
+                </div>
+                <a href="patients.html" class="btn btn-primary">View Patients →</a>
+            </section>
+
+            <section class="stats-grid">
+                <article class="stat-card">
+                    <span>Total Patients</span>
+                    <strong id="totalPatients">—</strong>
+                    <small>Registered patient records</small>
+                </article>
+
+                <article class="stat-card">
+                    <span>Dental Visits</span>
+                    <strong id="totalVisits">—</strong>
+                    <small>Recorded dental visits</small>
+                </article>
+
+                <article class="stat-card">
+                    <span>AI Assessments</span>
+                    <strong id="totalAssessments">—</strong>
+                    <small>Saved assessment records</small>
+                </article>
+
+                <article class="stat-card">
+                    <span>Pending Reviews</span>
+                    <strong id="pendingReviews">—</strong>
+                    <small>Awaiting dentist review</small>
+                </article>
+            </section>
+
+            <section class="dashboard-grid">
+
+                <article class="content-card">
+                    <div class="card-heading">
+                        <h3>Quick Actions</h3>
+                        <span>Workspace tools</span>
+                    </div>
+
+                    <div class="quick-actions">
+                        <a href="patients.html">＋ Add Patient</a>
+                        <a href="dental-analysis.html">✧ Dental Image</a>
+                        <a href="xray-analysis.html">▧ Upload X-ray</a>
+                        <a href="assessments.html">▤ View Assessments</a>
+                    </div>
+                </article>
+
+                <article class="content-card">
+                    <div class="card-heading">
+                        <h3>Platform Status</h3>
+                        <span>Connection</span>
+                    </div>
+                    <div id="platformStatus" class="status-box" aria-live="polite">
+                        Checking platform connection...
+                    </div>
+                </article>
+
+            </section>
+
+            <section class="content-card">
+                <div class="card-heading">
+                    <h3>Recent Assessments</h3>
+                    <a href="assessments.html">View all →</a>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Assessment ID</th>
+                                <th>Type</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recentAssessments">
+                            <tr>
+                                <td colspan="4">Assessment records will appear here.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </div>
+    </main>
+</div>
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/dashboard.js"></script>s
+</body>
+</html>

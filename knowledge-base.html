@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Base | TELEDENT DENTAL AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
+    <script src="js/knowledge-base.js" defer></script>
+</head>
+<body class="app-page">
+<div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+        <a href="dashboard.html" class="brand sidebar-brand">
+            <span class="brand-icon">T</span>
+            <span class="brand-name">TELEDENT <small>DENTAL AI</small></span>
+        </a>
+        <p class="sidebar-label">WORKSPACE</p>
+        <nav class="sidebar-nav">
+            <a href="dashboard.html">▦ Dashboard</a>
+            <a href="patients.html">♙ Patients</a>
+            <a href="dental-analysis.html">✧ Dental Analysis</a>
+            <a href="xray-analysis.html">▧ X-ray Analysis</a>
+            <a href="assessments.html">▤ Assessments</a>
+            <a href="dentist-portal.html">⚕ Dentist Portal</a>
+            <a href="knowledge-base.html" class="active">▣ Knowledge Base</a>
+        </nav>
+    </aside>
+
+    <main class="app-main">
+        <header class="app-header">
+            <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+            <div>
+                <h2>Dental Knowledge Base</h2>
+                <p>Access organized dental educational resources.</p>
+            </div>
+        </header>
+
+        <div class="page-content">
+
+            <section class="page-title-row">
+                <div>
+                    <span class="eyebrow">DENTAL KNOWLEDGE</span>
+                    <h1>Knowledge Base</h1>
+                    <p>Explore available verified dental resources.</p>
+                </div>
+            </section>
+
+            <section class="content-card">
+                <div class="search-toolbar">
+                    <input type="search" id="knowledgeSearch"
+                        placeholder="Search dental topics and resources...">
+
+                    <select id="knowledgeCategory">
+                        <option value="all">All categories</option>
+                        <option value="oral_health">Oral Health</option>
+                        <option value="periodontology">Periodontology</option>
+                        <option value="endodontics">Endodontics</option>
+                        <option value="radiology">Dental Radiology</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="knowledge-grid" id="knowledgeResults">
+                    <article class="feature-card">
+                        <div class="feature-icon">▣</div>
+                        <h3>Dental Knowledge Resources</h3>
+                        <p>Verified resources will appear here.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="notice-card">
+                <strong>Evidence and verification</strong>
+                <p>
+                    Clinical resources should be sourced from reliable
+                    professional publications and reviewed before
+                    being used to support clinical decisions.
+                </p>
+            </section>
+
+        </div>
+    </main>
+</div>
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/knowledge-base.js"></script>
+</body>
+</html>

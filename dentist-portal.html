@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dentist Portal | TELEDENT DENTAL AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
+    <script src="js/dentist-portal.js" defer></script>
+</head>
+<body class="app-page">
+<div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+        <a href="dashboard.html" class="brand sidebar-brand">
+            <span class="brand-icon">T</span>
+            <span class="brand-name">TELEDENT <small>DENTAL AI</small></span>
+        </a>
+        <p class="sidebar-label">WORKSPACE</p>
+        <nav class="sidebar-nav">
+            <a href="dashboard.html">▦ Dashboard</a>
+            <a href="patients.html">♙ Patients</a>
+            <a href="dental-analysis.html">✧ Dental Analysis</a>
+            <a href="xray-analysis.html">▧ X-ray Analysis</a>
+            <a href="assessments.html">▤ Assessments</a>
+            <a href="dentist-portal.html" class="active">⚕ Dentist Portal</a>
+            <a href="knowledge-base.html">▣ Knowledge Base</a>
+        </nav>
+    </aside>
+
+    <main class="app-main">
+        <header class="app-header">
+            <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+            <div>
+                <h2>Dentist Portal</h2>
+                <p>Professional clinical review workspace.</p>
+            </div>
+        </header>
+
+        <div class="page-content">
+
+            <section class="page-title-row">
+                <div>
+                    <span class="eyebrow">PROFESSIONAL WORKSPACE</span>
+                    <h1>Dentist Review Center</h1>
+                    <p>Review assessments and manage clinical workflows.</p>
+                </div>
+            </section>
+
+            <section class="stats-grid">
+                <article class="stat-card">
+                    <span>Pending Reviews</span>
+                    <strong id="dentistPending">—</strong>
+                </article>
+                <article class="stat-card">
+                    <span>Completed Reviews</span>
+                    <strong id="dentistCompleted">—</strong>
+                </article>
+                <article class="stat-card">
+                    <span>Assigned Patients</span>
+                    <strong id="dentistPatients">—</strong>
+                </article>
+            </section>
+
+            <section class="content-card">
+                <div class="card-heading">
+                    <h3>Assessments Awaiting Review</h3>
+                </div>
+                <div id="dentistReviewList">
+                    Pending assessment records will appear here.
+                </div>
+            </section>
+
+            <section class="content-card">
+                <h3>Professional Profile</h3>
+                <div id="dentistProfile">
+                    Dentist profile information will appear here.
+                </div>
+            </section>
+
+        </div>
+    </main>
+</div>
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/dentist-portal.js"></script>
+</body>
+</html>

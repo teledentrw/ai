@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Details | TELEDENT DENTAL AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
+    <script src="js/patients.js" defer></script>
+</head>
+<body class="app-page">
+<div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+        <a href="dashboard.html" class="brand sidebar-brand">
+            <span class="brand-icon">T</span>
+            <span class="brand-name">TELEDENT <small>DENTAL AI</small></span>
+        </a>
+        <p class="sidebar-label">WORKSPACE</p>
+        <nav class="sidebar-nav">
+            <a href="dashboard.html">▦ Dashboard</a>
+            <a href="patients.html" class="active">♙ Patients</a>
+            <a href="dental-analysis.html">✧ Dental Analysis</a>
+            <a href="xray-analysis.html">▧ X-ray Analysis</a>
+            <a href="assessments.html">▤ Assessments</a>
+            <a href="dentist-portal.html">⚕ Dentist Portal</a>
+            <a href="knowledge-base.html">▣ Knowledge Base</a>
+        </nav>
+    </aside>
+
+    <main class="app-main">
+        <header class="app-header">
+            <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+            <div>
+                <h2>Patient Profile</h2>
+                <p>Patient clinical information and history.</p>
+            </div>
+        </header>
+
+        <div class="page-content">
+            <a href="patients.html" class="back-link">← Back to Patients</a>
+
+            <section class="content-card patient-profile">
+                <div class="patient-avatar">P</div>
+                <div>
+                    <span class="eyebrow">PATIENT PROFILE</span>
+                    <h1 id="detailPatientName">Patient Information</h1>
+                    <p id="detailPatientNumber">Patient number: Loading...</p>
+                </div>
+            </section>
+
+            <section class="card-grid two-columns">
+                <article class="content-card">
+                    <h3>Personal Information</h3>
+                    <div id="personalInformation">Loading patient information...</div>
+                </article>
+
+                <article class="content-card">
+                    <h3>Dental Profile</h3>
+                    <div id="dentalProfile">Loading dental profile...</div>
+                </article>
+            </section>
+
+            <section class="content-card">
+                <div class="card-heading">
+                    <h3>Dental Visit History</h3>
+                </div>
+                <div id="patientVisits">Visit records will appear here.</div>
+            </section>
+
+            <section class="content-card">
+                <div class="card-heading">
+                    <h3>AI Assessment History</h3>
+                </div>
+                <div id="patientAssessments">Assessment records will appear here.</div>
+            </section>
+        </div>
+    </main>
+</div>
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/patient-details.js"></script>
+</body>
+</html>
